@@ -1,0 +1,38 @@
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+env/
+
+# VS Code
+.vscode/
+
+# Database
+database/
+*.db
+*.sqlite
+*.sqlite3
+
+# Company and LLP data
+csv_files/
+new_data/
+output/
+
+# Data files
+*.xlsx
+*.xls
+*.xlsm
+*.csv
+
+# Credentials
+.env
+.env.*
+credentials.json
+secrets/
+
+# Logs
+*.log
+
+desktop.ini
